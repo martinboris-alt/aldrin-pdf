@@ -54,7 +54,13 @@ Windows may show a SmartScreen warning because the app is new: click **More info
 
 ## Privacy
 
-Aldrin PDF works offline. Your drawings and markups never leave your computer; markups are saved inside the PDF itself. The app only goes online if you choose to download the optional translation models or use an online translation service with your own key.
+Aldrin PDF works offline. Your drawings and markups never leave your computer; markups are saved inside the PDF itself. The app checks GitHub for new versions; crash reports and an anonymous weekly usage count are sent only if you allow them (File › Options). Details in the [privacy policy](https://projectmechanicalpro.com/privacy/aldrin-pdf.html).
+
+## Guides
+
+- [How to number welds on piping isometric PDFs (weld map)](https://projectmechanicalpro.com/en/aldrin-pdf/number-welds-piping-isometric-pdf)
+- [Weld log in Excel: diameter inches, repair rate and random NDE](https://projectmechanicalpro.com/en/aldrin-pdf/weld-log-excel-diameter-inches-nde)
+- [How to mark up piping isometric PDFs: clouds, red-lines and as-built](https://projectmechanicalpro.com/en/aldrin-pdf/markup-piping-isometrics-pdf)
 
 ## Notes
 
@@ -66,6 +72,11 @@ Aldrin PDF works offline. Your drawings and markups never leave your computer; m
 
 ### En español
 
-**Aldrin PDF** es un editor de PDF gratuito pensado para revisar isométricos de tubería: nubes de revisión, tuberías iso que se ajustan solas a los ejes, soldaduras de taller y de campo numeradas automáticamente, cotas, válvulas y accesorios, línea de prueba hidráulica y marcas que se pueden hacer permanentes. Funciona en Windows, Linux y en el navegador. Descárgalo gratis desde la [página de descarga](https://projectmechanicalpro.com/en/aldrin-pdf#download).
+**Aldrin PDF** es un editor de PDF gratuito pensado para revisar isométricos de tubería: nubes de revisión, tuberías iso que se ajustan solas a los ejes, soldaduras de taller y de campo numeradas automáticamente, cotas, válvulas y accesorios, línea de prueba hidráulica y marcas que se pueden hacer permanentes. Funciona en Windows, Linux y en el navegador. Descárgalo gratis desde la [página de descarga](https://projectmechanicalpro.com/es/aldrin-pdf#download).
+
+Guías:
+[numerar soldaduras en isométricos PDF](https://projectmechanicalpro.com/es/aldrin-pdf/numerar-soldaduras-isometricos-pdf) ·
+[welding book en Excel: pulgadas diametrales y END aleatorio](https://projectmechanicalpro.com/es/aldrin-pdf/welding-book-excel-pulgadas-diametrales) ·
+[marcar isométricos PDF](https://projectmechanicalpro.com/es/aldrin-pdf/marcar-isometricos-pdf-revision).
 
 © 2026 Martin Boris Juica Becerra · MechanicalPro. Free to use; see [LICENSE](LICENSE).
